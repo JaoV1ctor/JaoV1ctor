@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/terminal.svg" width="100%" alt="Terminal: João Victor, desenvolvedor focado em IA e automação. Trabalha com IA no fluxo de desenvolvimento, usando Claude, Gemini e Antigravity, e gosta de entregar soluções para problemas reais." />
+  <img src="assets/terminal.svg" width="100%" alt="Terminal: João Victor, desenvolvedor focado em IA e automação. Trabalha com IA no fluxo de desenvolvimento, usando Claude, Codex e Orca, e gosta de entregar soluções para problemas reais." />
 </p>
 
 ## 👋 Quem sou
@@ -63,7 +63,7 @@ Sou **João Victor**, desenvolvedor focado em **agentes de IA, automação de pr
 ## 🛠️ Stack
 
 <p align="center">
-  <img src="assets/stack.svg" width="100%" alt="Claude, Gemini, OpenAI, LangChain, LangGraph, Ollama, pgvector, n8n, TypeScript, React, Next.js, Python, Node.js, Supabase, PostgreSQL, Docker, Cloudflare." />
+  <img src="assets/stack.svg" width="100%" alt="Claude, Codex, Orca, OpenAI, LangChain, LangGraph, Ollama, pgvector, n8n, TypeScript, React, Next.js, Python, Node.js, Supabase, PostgreSQL, Docker, Cloudflare." />
 </p>
 
 ## 📈 Atividade

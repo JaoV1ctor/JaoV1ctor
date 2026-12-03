@@ -44,7 +44,7 @@ def terminal():
     lines = [
         ("$ quem-sou", PL), ("João Victor, desenvolvedor focado em IA e automação.", FG),
         ("$ o-que-sei-fazer", PL), ("Agentes de IA, automações, aplicações web, APIs e bancos de dados.", FG),
-        ("$ como-trabalho", PL), ("Com IA no fluxo de desenvolvimento: Claude, Gemini e Antigravity.", FG),
+        ("$ como-trabalho", PL), ("Com IA no fluxo de desenvolvimento: Claude, Codex e Orca.", FG),
         ("$ o-que-me-move", PL), ("Pegar um problema real e entregar uma solução funcionando.", FG),
     ]
     body = panel(w, h) + f'<rect width="{w}" height="44" fill="#16213A" clip-path="url(#p)"/>'
@@ -116,7 +116,7 @@ def projects():
 def stack():
     w, h = 900, 150
     rows = [
-        ["Claude", "Gemini", "OpenAI", "LangChain", "LangGraph", "Ollama", "pgvector", "n8n"],
+        ["Claude", "Codex", "Orca", "OpenAI", "LangChain", "LangGraph", "Ollama", "pgvector", "n8n"],
         ["TypeScript", "React", "Next.js", "Python", "Node.js", "Supabase", "PostgreSQL", "Docker", "Cloudflare"],
     ]
     body = panel(w, h) + '<g clip-path="url(#p)">'
