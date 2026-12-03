@@ -17,7 +17,7 @@
 Sou **João Victor**, desenvolvedor focado em **agentes de IA, automação de processos e desenvolvimento web**.
 
 - 🧰 **Base:** TypeScript, React, Next.js, Python e Supabase.
-- 💼 **Para recrutadores:** o código dos projetos abaixo é público, e o contato é pelo [LinkedIn](https://linkedin.com/in/jo%C3%A3o-victor-melo-carvalho-a280a3271/).
+- 💼 **Para recrutadores:** há projetos em produção e repositórios públicos logo abaixo, e o contato é pelo [LinkedIn](https://linkedin.com/in/jo%C3%A3o-victor-melo-carvalho-a280a3271/).
 - 🤝 **Para clientes:** me conta o que você precisa automatizar ou construir.
 
 ## ⚡ O que eu sei fazer
@@ -26,9 +26,25 @@ Sou **João Victor**, desenvolvedor focado em **agentes de IA, automação de pr
   <img src="assets/solucoes.svg" width="100%" alt="Agentes de IA, automação, aplicações web, backend e dados." />
 </p>
 
-**Agentes de IA** (LLMs, RAG, fluxos multi-agente) · **Automação** ( webhooks, APIs) · **Web** (React, Next.js, TypeScript) · **Backend e dados** (Python, Node.js, Supabase, PostgreSQL)
+**Agentes de IA** (LLMs, RAG, fluxos multi-agente) · **Automação** (webhooks, APIs) · **Web** (React, Next.js, TypeScript) · **Backend e dados** (Python, Node.js, Supabase, PostgreSQL)
 
 ## 🚀 Projetos
+
+### Pela Autonoma, minha agência
+
+<p align="center">
+  <a href="https://barbearia-leonardo.pages.dev"><img src="assets/projeto-barbearia.svg" width="49%" alt="Barbearia do Léo, em produção: agendamento pelo site e por bot no WhatsApp, com painel de gestão. React, Supabase, WhatsApp API, Groq." /></a>
+  <img src="assets/projeto-crm-darvo.svg" width="49%" alt="CRM Darvô, em produção: CRM financeiro com portal do cliente, segurança e LGPD. React, TypeScript, Supabase." />
+  <a href="https://github.com/Autonoma-agency/Espa-o-Florescer"><img src="assets/projeto-florescer.svg" width="49%" alt="Espaço Florescer: estudo de arquitetura de landing para psicóloga, com conteúdo fictício. Nuxt, GSAP, Lenis, Tailwind." /></a>
+</p>
+
+| Projeto | Destaques | Acesso |
+| :--- | :--- | :--- |
+| Barbearia do Léo | Agendamento, fila de espera, lembretes e bot no WhatsApp | [site ao vivo](https://barbearia-leonardo.pages.dev) |
+| CRM Darvô | Painel financeiro, portal do cliente, RLS no banco e dados sensíveis cifrados | código privado |
+| Espaço Florescer (estudo) | Arquitetura de landing page com conteúdo fictício | [repositório](https://github.com/Autonoma-agency/Espa-o-Florescer) |
+
+### Projetos pessoais
 
 <p align="center">
   <a href="https://github.com/JaoV1ctor/V1CTOR-HUB"><img src="assets/projeto-v1ctor-hub.svg" width="49%" alt="V1CTOR HUB: hub de serviços e portfólio. Next.js, React, Framer Motion." /></a>
@@ -43,16 +59,6 @@ Sou **João Victor**, desenvolvedor focado em **agentes de IA, automação de pr
 | Vibe Portfolio | [repositório](https://github.com/JaoV1ctor/Portif-lio) | [abrir](https://jaov1ctors-portifolio.vercel.app/) |
 | Gu Cortes | [repositório](https://github.com/JaoV1ctor/Gu-cortes) | |
 | Elite Terminal | [repositório](https://github.com/JaoV1ctor/Dashboard-financeiro) | |
-
-### Pela Autonoma, minha agência
-
-<p align="center">
-  <a href="https://github.com/Autonoma-agency/Espa-o-Florescer"><img src="assets/projeto-florescer.svg" width="49%" alt="Espaço Florescer: estudo de arquitetura de landing para psicóloga, com conteúdo fictício. Nuxt, GSAP, Lenis, Tailwind." /></a>
-</p>
-
-| Projeto | Código |
-| :--- | :--- |
-| Espaço Florescer (estudo) | [repositório](https://github.com/Autonoma-agency/Espa-o-Florescer) |
 
 ## 📡 No meu radar
 

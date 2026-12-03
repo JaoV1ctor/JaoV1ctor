@@ -94,6 +94,8 @@ def projects():
         ("portfolio", "Vibe Portfolio", ["Experiência interativa com terminal,", "3D e contato direto."], "Next.js · TypeScript · Spline"),
         ("gu-cortes", "Gu Cortes", ["Agendamento para barbearia que", "bloqueia horário duplicado."], "Next.js · Supabase · Google Calendar"),
         ("dashboard", "Elite Terminal", ["Conversor cripto e fiat com", "dados em tempo real."], "JavaScript · Tailwind · Chart.js"),
+        ("barbearia", "Barbearia do Léo", ["Agendamento pelo site e por bot", "no WhatsApp, com painel de gestão."], "React · Supabase · WhatsApp API · Groq"),
+        ("crm-darvo", "CRM Darvô", ["CRM financeiro com portal do", "cliente, segurança e LGPD."], "React · TypeScript · Supabase"),
         ("florescer", "Espaço Florescer", ["Estudo de arquitetura: landing para", "psicóloga, com conteúdo fictício."], "Nuxt · GSAP · Lenis · Tailwind"),
     ]
     w, h = 440, 210
@@ -105,10 +107,14 @@ def projects():
                 + text(28, 78, title, 30, font="T", weight=800)
                 + text(28, 114, desc[0], 17, MUTED) + text(28, 138, desc[1], 17, MUTED)
                 + text(28, 178, stack, 15, PL, weight=700)
-                + f'<g class="arrow"><path d="M386 56L406 36M390 36h16v16" fill="none" stroke="{FG}" stroke-width="3.5" stroke-linecap="round"/></g>')
+                + (f'<rect x="270" y="20" width="148" height="30" rx="15" fill="#16213A" stroke="{PL}"/>'
+                   f'<circle class="live" cx="288" cy="35" r="5" fill="{ACC}"/>' + text(302, 40, "EM PRODUÇÃO", 13, weight=800)
+                   if slug in ("barbearia", "crm-darvo") else
+                   f'<g class="arrow"><path d="M386 56L406 36M390 36h16v16" fill="none" stroke="{FG}" stroke-width="3.5" stroke-linecap="round"/></g>'))
         css = (".shine{opacity:.14;transform:skewX(-18deg) translateX(-120px);animation:shine 5s ease-in-out infinite}"
                "@keyframes shine{0%{transform:skewX(-18deg) translateX(-120px)}55%,100%{transform:skewX(-18deg) translateX(760px)}}"
                ".bar{transform-origin:28px 0;animation:grow 3s ease-in-out infinite}@keyframes grow{50%{transform:scaleX(2.4)}}"
+               ".live{animation:live 1.4s ease-in-out infinite}@keyframes live{50%{opacity:.25}}"
                ".arrow{animation:go 1.8s ease-in-out infinite}@keyframes go{50%{transform:translate(5px,-5px)}}")
         save(f"projeto-{slug}", w, h, f"{title}: {' '.join(desc)} {stack}", body, css)
 
