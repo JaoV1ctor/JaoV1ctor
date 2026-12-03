@@ -69,7 +69,7 @@ Sou **João Victor**, desenvolvedor focado em **agentes de IA, automação de pr
 ## 🛠️ Stack
 
 <p align="center">
-  <img src="assets/stack.svg" width="100%" alt="Claude, Codex, Orca, OpenAI, LangChain, LangGraph, Ollama, pgvector, n8n, TypeScript, React, Next.js, Python, Node.js, Supabase, PostgreSQL, Docker, Cloudflare." />
+  <img src="assets/stack.svg" width="100%" alt="Claude, Codex, Orca, OpenAI, LangChain, LangGraph, Ollama, pgvector, TypeScript, React, Next.js, Python, Node.js, Supabase, PostgreSQL, Docker, Cloudflare." />
 </p>
 
 ## 📈 Atividade

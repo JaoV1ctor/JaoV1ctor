@@ -68,7 +68,7 @@ def solutions():
     w, h = 900, 240
     cards = [
         ("Agentes de IA", ["LLMs, RAG e fluxos", "multi-agente"], "M12 18h32v28H12z M28 18V8 M22 29h2 M34 29h2 M21 38h14"),
-        ("Automação", ["Workflows com n8n,", "webhooks e APIs"], "M32 6L14 32h13l-3 20 20-28H31z"),
+        ("Automação", ["Fluxos com", "webhooks e APIs"], "M32 6L14 32h13l-3 20 20-28H31z"),
         ("Aplicações web", ["Interfaces em React,", "Next.js e TypeScript"], "M8 12h40v30H8z M8 21h40 M20 50h16"),
         ("Backend e dados", ["Python, Node.js,", "Supabase e Postgres"], "M12 28a8 8 0 1 0 .1 0 M44 8a8 8 0 1 0 .1 0 M44 36a8 8 0 1 0 .1 0 M19 32l18-14 M19 39l18 6"),
     ]
@@ -122,7 +122,7 @@ def projects():
 def stack():
     w, h = 900, 150
     rows = [
-        ["Claude", "Codex", "Orca", "OpenAI", "LangChain", "LangGraph", "Ollama", "pgvector", "n8n"],
+        ["Claude", "Codex", "Orca", "OpenAI", "LangChain", "LangGraph", "Ollama", "pgvector"],
         ["TypeScript", "React", "Next.js", "Python", "Node.js", "Supabase", "PostgreSQL", "Docker", "Cloudflare"],
     ]
     body = panel(w, h) + '<g clip-path="url(#p)">'
