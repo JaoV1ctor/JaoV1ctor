@@ -1,0 +1,36 @@
+name: Radar e cobrinha
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?color_snake=#FF6B3D&color_dots=#e6ebf5,#b9c9ff,#7f9dff,#4F7BFF,#0038FF
+            dist/snake-dark.svg?color_snake=#FF6B3D&color_dots=#16213A,#0028B8,#0038FF,#4F7BFF,#a9c0ff
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install fonttools==4.* brotli==1.*
+      - run: python scripts/build_radar.py dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

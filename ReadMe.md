@@ -1,90 +1,83 @@
-# 💫 João Victor | AI Engineer & Automation Specialist
-
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=A970FF&center=true&vCenter=true&width=750&lines=Desenvolvedor+de+Automações+%26+IA+%F0%9F%A4%96;Vibe+Coding+Specialist+%F0%9F%9A%80;Arquitetura+de+Agentes+Autônomos;Sistemas+de+Alta+Fidelidade" alt="Typing SVG" />
+  <img src="assets/banner.svg" width="100%" alt="João Victor, AI Engineer e Automation Specialist. Eu transformo processos manuais em sistemas inteligentes." />
 </p>
 
 <p align="center">
-  <a href="https://jaov1ctors-portifolio.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfólio-A970FF?style=for-the-badge&logo=react&logoColor=white" alt="Portfólio" />
-  </a>
-  <a href="https://linkedin.com/in/jo%C3%A3o-victor-melo-carvalho-a280a3271/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://www.instagram.com/jaov1ctor.ai/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-</p>
-
----
-
-## 🤖 Sobre Mim
-
-Focado na convergência entre **Inteligência Artificial**, **Agentes Autônomos** e **Automação de Sistemas de Alta Fidelidade**. Atualmente, projeto ecossistemas digitais utilizando metodologias modernas — transformando lógica corporativa complexa em interfaces fluidas, automatizadas e inteligentes.
-
-* 🧠 **Visão:** Otimizar e escalar a eficiência de negócios modernos através de agentes autônomos e hiperautomação.
-* ⚡ **Expertise:** Arquitetura de Workflows escaláveis, Integração de LLMs de ponta e Engenharia de Prompt avançada.
-* 🤝 **Mindset:** Resolução ágil de problemas, entrega ágil de valor e código focado em performance.
-
----
-
-## 🛠️ Tecnologias & Ecossistema
-
-### 🤖 AI, LLMs & Agentes Autônomos
-![Claude](https://img.shields.io/badge/Claude_AI-D97756?style=for-the-badge&logo=anthropic&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3A?style=for-the-badge&logo=chainlink&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-![PgVector](https://img.shields.io/badge/pgvector-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### ⚡ Automação & Backend
-![n8n](https://img.shields.io/badge/n8n-FF6C37?style=for-the-badge&logo=n8n&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-### 💻 Desenvolvimento & Front-End
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![VibeCoding](https://img.shields.io/badge/Vibe_Coding-A970FF?style=for-the-badge)
-
----
-
-## 🚀 Arquiteturas & Projetos
-Desenvolvo arquiteturas de ponta unindo a flexibilidade de agentes e a precisão do desenvolvimento moderno:
-
-| Solução / Projeto | Tecnologias Utilizadas | Objetivo e Impacto | Status |
-| :--- | :--- | :--- | :--- |
-| **🤖 Orquestração de Agentes** | LangGraph, LangChain, Claude | Fluxos multi-agente robustos para tomadas de decisão autônomas | `Em produção` 🚀 |
-| **⚡ Integrações & Hiperautomação** | n8n, Supabase, Webhooks, APIs | Automação e sincronização ultra-rápida de processos B2B | `Concluído` ✅ |
-| **🧠 Vector Search & RAG** | PostgreSQL, PgVector, Ollama | Recuperação avançada de dados (RAG) em bases de conhecimento | `Otimizado` ⚡ |
-
----
-
-## 📊 Performance & Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=JaoV1ctor&theme=dracula&show_icons=true&hide_border=false&include_all_commits=true&count_private=true" alt="Estatísticas de João Victor" height="175" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=JaoV1ctor&theme=dracula&hide_border=false&layout=compact" alt="Linguagens de João Victor" height="175" />
+  <a href="https://jaov1ctors-portifolio.vercel.app/"><img src="https://img.shields.io/badge/Portfólio-0038FF?style=for-the-badge&logo=react&logoColor=white" alt="Portfólio" /></a>
+  <a href="https://linkedin.com/in/jo%C3%A3o-victor-melo-carvalho-a280a3271/"><img src="https://img.shields.io/badge/LinkedIn-0028B8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/jaov1ctor.ai/"><img src="https://img.shields.io/badge/Instagram-0B1220?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=JaoV1ctor&theme=dracula&hide_border=false" alt="Streak de Contribuições" width="100%" />
+  <img src="assets/terminal.svg" width="100%" alt="Terminal: João Victor, desenvolvedor focado em IA e automação. Agora constrói um assistente com IA e o site da Autonoma." />
 </p>
 
----
+## 👋 Quem sou
 
-## 🌐 Conecte-se Comigo!
-Que tal elevarmos o nível das suas automações e infraestruturas de IA juntos?
+Sou **João Victor**, desenvolvedor focado em **agentes de IA, automação de processos e desenvolvimento web**. Gosto de pegar um problema real e entregar uma solução funcionando.
 
-* 📁 **Portfólio:** [jaov1ctors-portifolio.vercel.app](https://jaov1ctors-portifolio.vercel.app/)
-* 💼 **LinkedIn:** [João Victor Melo Carvalho](https://linkedin.com/in/jo%C3%A3o-victor-melo-carvalho-a280a3271/)
-* 📸 **Instagram:** [@jaov1ctor.ai](https://www.instagram.com/jaov1ctor.ai/)
+- 🔭 **Fazendo agora:** um assistente com IA e o site da [Autonoma](https://instagram.com/autonoma.agencia), minha agência.
+- 🧰 **Base:** TypeScript, React, Next.js, Python, n8n e Supabase.
+- 💼 **Para recrutadores:** o código dos projetos abaixo é público, e o contato é pelo [LinkedIn](https://linkedin.com/in/jo%C3%A3o-victor-melo-carvalho-a280a3271/).
+- 🤝 **Para clientes:** me conta o que você precisa automatizar ou construir.
 
----
+## ⚡ O que eu sei fazer
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=JaoV1ctor&color=a970ff&style=for-the-badge&label=VISITAS" alt="Visitor Count" />
+  <img src="assets/solucoes.svg" width="100%" alt="Agentes de IA, automação, aplicações web, backend e dados." />
+</p>
+
+**Agentes de IA** (LLMs, RAG, fluxos multi-agente) · **Automação** (n8n, webhooks, APIs) · **Web** (React, Next.js, TypeScript) · **Backend e dados** (Python, Node.js, Supabase, PostgreSQL)
+
+## 🚀 Projetos
+
+<p align="center">
+  <a href="https://github.com/JaoV1ctor/V1CTOR-HUB"><img src="assets/projeto-v1ctor-hub.svg" width="49%" alt="V1CTOR HUB: hub de serviços e portfólio. Next.js, React, Framer Motion." /></a>
+  <a href="https://github.com/JaoV1ctor/Portif-lio"><img src="assets/projeto-portfolio.svg" width="49%" alt="Vibe Portfolio: experiência interativa. Next.js, TypeScript, Spline." /></a>
+  <a href="https://github.com/JaoV1ctor/Gu-cortes"><img src="assets/projeto-gu-cortes.svg" width="49%" alt="Gu Cortes: agendamento para barbearia. Next.js, Supabase, Google Calendar." /></a>
+  <a href="https://github.com/JaoV1ctor/Dashboard-financeiro"><img src="assets/projeto-dashboard.svg" width="49%" alt="Elite Terminal: conversor cripto e fiat. JavaScript, Tailwind, Chart.js." /></a>
+</p>
+
+| Projeto | Código | Demo |
+| :--- | :--- | :--- |
+| V1CTOR HUB | [repositório](https://github.com/JaoV1ctor/V1CTOR-HUB) | [v1ctor-hub.vercel.app](https://v1ctor-hub.vercel.app) |
+| Vibe Portfolio | [repositório](https://github.com/JaoV1ctor/Portif-lio) | [abrir](https://jaov1ctors-portifolio.vercel.app/) |
+| Gu Cortes | [repositório](https://github.com/JaoV1ctor/Gu-cortes) | |
+| Elite Terminal | [repositório](https://github.com/JaoV1ctor/Dashboard-financeiro) | |
+
+## 📡 No meu radar
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/JaoV1ctor/JaoV1ctor/output/radar.svg" width="100%" alt="Painel animado com o que estou construindo, estudando e buscando como próximo passo." />
+</p>
+
+## 🛠️ Stack
+
+<p align="center">
+  <img src="assets/stack.svg" width="100%" alt="Claude, Gemini, OpenAI, LangChain, LangGraph, Ollama, pgvector, n8n, TypeScript, React, Next.js, Python, Node.js, Supabase, PostgreSQL, Docker, Cloudflare." />
+</p>
+
+## 📈 Atividade
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JaoV1ctor/JaoV1ctor/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/JaoV1ctor/JaoV1ctor/output/snake.svg" width="100%" alt="Cobrinha percorrendo o gráfico de contribuições" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=JaoV1ctor&background=0B1220&border=0038FF&stroke=0028B8&ring=4F7BFF&fire=FF6B3D&currStreakNum=F2F5FA&sideNums=F2F5FA&currStreakLabel=4F7BFF&sideLabels=4F7BFF&dates=A9B8D6&locale=pt_BR" width="100%" alt="Sequência de contribuições no GitHub" />
+</p>
+
+## 🤝 Vamos conversar
+
+<p align="center">
+  <a href="https://linkedin.com/in/jo%C3%A3o-victor-melo-carvalho-a280a3271/"><img src="assets/cta.svg" width="100%" alt="Vamos construir algo juntos? Fala comigo no LinkedIn." /></a>
+</p>
+
+<p align="center">
+  <a href="https://www.instagram.com/jaov1ctor.ai/">@jaov1ctor.ai</a> ·
+  <a href="https://linkedin.com/in/jo%C3%A3o-victor-melo-carvalho-a280a3271/">LinkedIn</a> ·
+  <a href="https://jaov1ctors-portifolio.vercel.app/">Portfólio</a>
 </p>

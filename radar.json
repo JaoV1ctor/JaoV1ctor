@@ -1,0 +1,97 @@
+{
+  "inicio": "2026-11-30",
+  "construindo": [
+    {
+      "titulo": "Assistente com IA",
+      "detalhe": "Respostas naturais para quem chega no site"
+    },
+    {
+      "titulo": "Site da Autonoma",
+      "detalhe": "React, 3D e animações"
+    },
+    {
+      "titulo": "Este perfil animado",
+      "detalhe": "SVG, Python e GitHub Actions"
+    }
+  ],
+  "estudando": [
+    {
+      "titulo": "Agentes com LangGraph",
+      "detalhe": "Estado, memória e vários agentes juntos"
+    },
+    {
+      "titulo": "RAG com pgvector",
+      "detalhe": "Busca semântica em bases de conhecimento"
+    },
+    {
+      "titulo": "Avaliação de LLMs",
+      "detalhe": "Medir a qualidade das respostas"
+    },
+    {
+      "titulo": "APIs com FastAPI",
+      "detalhe": "Python rápido, tipado e documentado"
+    },
+    {
+      "titulo": "Segurança em APIs",
+      "detalhe": "Autenticação, validação e segredos"
+    },
+    {
+      "titulo": "Testes automatizados",
+      "detalhe": "Confiança para mudar o código"
+    },
+    {
+      "titulo": "Docker",
+      "detalhe": "O mesmo ambiente em qualquer máquina"
+    },
+    {
+      "titulo": "CI/CD com GitHub Actions",
+      "detalhe": "Testar e publicar sem passo manual"
+    },
+    {
+      "titulo": "Modelagem em PostgreSQL",
+      "detalhe": "Índices, relações e políticas de acesso"
+    },
+    {
+      "titulo": "Automações com n8n",
+      "detalhe": "Fluxos com tratamento de erro"
+    },
+    {
+      "titulo": "Model Context Protocol",
+      "detalhe": "Ferramentas e dados para agentes"
+    },
+    {
+      "titulo": "Observabilidade",
+      "detalhe": "Logs e custos de aplicações com IA"
+    }
+  ],
+  "proximo": [
+    {
+      "titulo": "Vaga como dev de IA",
+      "detalhe": "Construir produtos com um time"
+    },
+    {
+      "titulo": "Projetos open source",
+      "detalhe": "Publicar agentes e automações reutilizáveis"
+    },
+    {
+      "titulo": "Inglês técnico",
+      "detalhe": "Trabalhar com times de fora do Brasil"
+    },
+    {
+      "titulo": "Agente publicado na nuvem",
+      "detalhe": "Com demo aberta para testar"
+    }
+  ],
+  "ignorar_repos": [
+    "Teste",
+    "teste-wagering-processor-",
+    "Projeto_cont-bil"
+  ],
+  "nomes_repos": {
+    "Portif-lio": "Vibe Portfolio",
+    "portif-lio-IA": "Portfólio com IA",
+    "V1CTOR-HUB": "V1CTOR HUB",
+    "Dashboard-financeiro": "Elite Terminal",
+    "Gu-cortes": "Gu Cortes"
+  }
+}
