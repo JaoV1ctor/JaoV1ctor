@@ -96,7 +96,7 @@ def projects():
         ("dashboard", "Elite Terminal", ["Conversor cripto e fiat com", "dados em tempo real."], "JavaScript · Tailwind · Chart.js"),
         ("barbearia", "Barbearia do Léo", ["Agendamento pelo site e por bot", "no WhatsApp, com painel de gestão."], "React · Supabase · WhatsApp API · Groq"),
         ("crm-darvo", "CRM Darvô", ["CRM financeiro com portal do", "cliente, segurança e LGPD."], "React · TypeScript · Supabase"),
-        ("florescer", "Espaço Florescer", ["Estudo de arquitetura: landing para", "psicóloga, com conteúdo fictício."], "Nuxt · GSAP · Lenis · Tailwind"),
+        ("florescer", "Espaço Florescer", ["Site institucional para psicóloga,", "com atendimento presencial e online."], "Nuxt · GSAP · Lenis · Tailwind"),
     ]
     w, h = 440, 210
     for i, (slug, title, desc, stack) in enumerate(items):

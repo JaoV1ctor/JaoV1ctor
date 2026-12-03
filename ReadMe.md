@@ -35,14 +35,20 @@ Sou **João Victor**, desenvolvedor focado em **agentes de IA, automação de pr
 <p align="center">
   <a href="https://barbearia-leonardo.pages.dev"><img src="assets/projeto-barbearia.svg" width="49%" alt="Barbearia do Léo, em produção: agendamento pelo site e por bot no WhatsApp, com painel de gestão. React, Supabase, WhatsApp API, Groq." /></a>
   <img src="assets/projeto-crm-darvo.svg" width="49%" alt="CRM Darvô, em produção: CRM financeiro com portal do cliente, segurança e LGPD. React, TypeScript, Supabase." />
-  <a href="https://github.com/Autonoma-agency/Espa-o-Florescer"><img src="assets/projeto-florescer.svg" width="49%" alt="Espaço Florescer: estudo de arquitetura de landing para psicóloga, com conteúdo fictício. Nuxt, GSAP, Lenis, Tailwind." /></a>
+  <a href="https://github.com/Autonoma-agency/Espa-o-Florescer"><img src="assets/projeto-florescer.svg" width="49%" alt="Espaço Florescer: site institucional para psicóloga, com atendimento presencial e online. Nuxt, GSAP, Lenis, Tailwind." /></a>
 </p>
 
 | Projeto | Destaques | Acesso |
 | :--- | :--- | :--- |
 | Barbearia do Léo | Agendamento, fila de espera, lembretes e bot no WhatsApp | [site ao vivo](https://barbearia-leonardo.pages.dev) |
 | CRM Darvô | Painel financeiro, portal do cliente, RLS no banco e dados sensíveis cifrados | código privado |
-| Espaço Florescer (estudo) | Arquitetura de landing page com conteúdo fictício | [repositório](https://github.com/Autonoma-agency/Espa-o-Florescer) |
+| Espaço Florescer | Site institucional para psicóloga | [repositório](https://github.com/Autonoma-agency/Espa-o-Florescer) |
+
+<p align="center">
+  <a href="https://barbearia-leonardo.pages.dev"><img src="assets/caso-barbearia.svg" width="100%" alt="Caso Barbearia do Léo: cliente agenda pelo WhatsApp ou pelo site, o Supabase aplica as regras, o painel mostra a agenda e lembretes saem por e-mail." /></a>
+</p>
+
+**Caso Barbearia do Léo:** agendamento pelo [site](https://barbearia-leonardo.pages.dev) ou pelo WhatsApp, sem o Léo precisar parar para responder. A IA só entende a intenção e as respostas vêm de texto fixo; o banco impede horário duplicado e protege os dados dos clientes.
 
 ### Projetos pessoais
 
@@ -57,8 +63,14 @@ Sou **João Victor**, desenvolvedor focado em **agentes de IA, automação de pr
 | :--- | :--- | :--- |
 | V1CTOR HUB | [repositório](https://github.com/JaoV1ctor/V1CTOR-HUB) | [v1ctor-hub.vercel.app](https://v1ctor-hub.vercel.app) |
 | Vibe Portfolio | [repositório](https://github.com/JaoV1ctor/Portif-lio) | [abrir](https://jaov1ctors-portifolio.vercel.app/) |
-| Gu Cortes | [repositório](https://github.com/JaoV1ctor/Gu-cortes) | |
+| Gu Cortes | [repositório](https://github.com/JaoV1ctor/Gu-cortes) | [gu-cortes.vercel.app](https://gu-cortes.vercel.app) |
 | Elite Terminal | [repositório](https://github.com/JaoV1ctor/Dashboard-financeiro) | |
+
+### Vitrine
+
+<p align="center">
+  <img src="assets/vitrine.svg" width="100%" alt="Vitrine animada com telas dos projetos: Barbearia do Léo, CRM Darvô e Espaço Florescer." />
+</p>
 
 ## 📡 No meu radar
 
