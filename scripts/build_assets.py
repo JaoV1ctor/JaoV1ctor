@@ -40,11 +40,12 @@ def banner():
 
 
 def terminal():
-    w, h, cycle = 900, 330, 18
+    w, h, cycle = 900, 422, 22
     lines = [
         ("$ quem-sou", PL), ("João Victor, desenvolvedor focado em IA e automação.", FG),
         ("$ o-que-sei-fazer", PL), ("Agentes de IA, automações, aplicações web, APIs e bancos de dados.", FG),
-        ("$ fazendo-agora", PL), ("Um assistente com IA e o site da Autonoma, minha agência.", FG),
+        ("$ como-trabalho", PL), ("Com IA no fluxo de desenvolvimento: Claude, Gemini e Antigravity.", FG),
+        ("$ o-que-me-move", PL), ("Pegar um problema real e entregar uma solução funcionando.", FG),
     ]
     body = panel(w, h) + f'<rect width="{w}" height="44" fill="#16213A" clip-path="url(#p)"/>'
     body += "".join(f'<circle cx="{28 + i * 22}" cy="22" r="6" fill="{c}"/>' for i, c in enumerate((PL, MUTED, FG)))
@@ -58,7 +59,7 @@ def terminal():
         css += (f".c{i}{{opacity:0;animation:c{i} {cycle}s steps(48,end) infinite}}"
                 f"@keyframes c{i}{{0%,{start}%{{opacity:1;transform:translateX(0)}}{end}%,96%{{opacity:1;transform:translateX(846px)}}"
                 f"96.1%,100%{{opacity:1;transform:translateX(0)}}}}")
-    body += f'<rect class="cur" x="34" y="306" width="12" height="4" fill="{ACC}"/>'
+    body += f'<rect class="cur" x="34" y="398" width="12" height="4" fill="{ACC}"/>'
     css += ".cur{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}"
     save("terminal", w, h, " ".join(line.lstrip("$ ") for line, _ in lines), body, css)
 
@@ -93,6 +94,7 @@ def projects():
         ("portfolio", "Vibe Portfolio", ["Experiência interativa com terminal,", "3D e contato direto."], "Next.js · TypeScript · Spline"),
         ("gu-cortes", "Gu Cortes", ["Agendamento para barbearia que", "bloqueia horário duplicado."], "Next.js · Supabase · Google Calendar"),
         ("dashboard", "Elite Terminal", ["Conversor cripto e fiat com", "dados em tempo real."], "JavaScript · Tailwind · Chart.js"),
+        ("florescer", "Espaço Florescer", ["Estudo de arquitetura: landing para", "psicóloga, com conteúdo fictício."], "Nuxt · GSAP · Lenis · Tailwind"),
     ]
     w, h = 440, 210
     for i, (slug, title, desc, stack) in enumerate(items):

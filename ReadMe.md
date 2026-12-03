@@ -9,14 +9,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/terminal.svg" width="100%" alt="Terminal: João Victor, desenvolvedor focado em IA e automação. Agora constrói um assistente com IA e o site da Autonoma." />
+  <img src="assets/terminal.svg" width="100%" alt="Terminal: João Victor, desenvolvedor focado em IA e automação. Trabalha com IA no fluxo de desenvolvimento, usando Claude, Gemini e Antigravity, e gosta de entregar soluções para problemas reais." />
 </p>
 
 ## 👋 Quem sou
 
-Sou **João Victor**, desenvolvedor focado em **agentes de IA, automação de processos e desenvolvimento web**. Gosto de pegar um problema real e entregar uma solução funcionando.
+Sou **João Victor**, desenvolvedor focado em **agentes de IA, automação de processos e desenvolvimento web**.
 
-- 🔭 **Fazendo agora:** um assistente com IA e o site da [Autonoma](https://instagram.com/autonoma.agencia), minha agência.
 - 🧰 **Base:** TypeScript, React, Next.js, Python, n8n e Supabase.
 - 💼 **Para recrutadores:** o código dos projetos abaixo é público, e o contato é pelo [LinkedIn](https://linkedin.com/in/jo%C3%A3o-victor-melo-carvalho-a280a3271/).
 - 🤝 **Para clientes:** me conta o que você precisa automatizar ou construir.
@@ -44,6 +43,16 @@ Sou **João Victor**, desenvolvedor focado em **agentes de IA, automação de pr
 | Vibe Portfolio | [repositório](https://github.com/JaoV1ctor/Portif-lio) | [abrir](https://jaov1ctors-portifolio.vercel.app/) |
 | Gu Cortes | [repositório](https://github.com/JaoV1ctor/Gu-cortes) | |
 | Elite Terminal | [repositório](https://github.com/JaoV1ctor/Dashboard-financeiro) | |
+
+### Pela Autonoma, minha agência
+
+<p align="center">
+  <a href="https://github.com/Autonoma-agency/Espa-o-Florescer"><img src="assets/projeto-florescer.svg" width="49%" alt="Espaço Florescer: estudo de arquitetura de landing para psicóloga, com conteúdo fictício. Nuxt, GSAP, Lenis, Tailwind." /></a>
+</p>
+
+| Projeto | Código |
+| :--- | :--- |
+| Espaço Florescer (estudo) | [repositório](https://github.com/Autonoma-agency/Espa-o-Florescer) |
 
 ## 📡 No meu radar
 
