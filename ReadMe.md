@@ -16,7 +16,7 @@
 
 Sou **João Victor**, desenvolvedor focado em **agentes de IA, automação de processos e desenvolvimento web**.
 
-- 🧰 **Base:** TypeScript, React, Next.js, Python, n8n e Supabase.
+- 🧰 **Base:** TypeScript, React, Next.js, Python e Supabase.
 - 💼 **Para recrutadores:** o código dos projetos abaixo é público, e o contato é pelo [LinkedIn](https://linkedin.com/in/jo%C3%A3o-victor-melo-carvalho-a280a3271/).
 - 🤝 **Para clientes:** me conta o que você precisa automatizar ou construir.
 
@@ -26,7 +26,7 @@ Sou **João Victor**, desenvolvedor focado em **agentes de IA, automação de pr
   <img src="assets/solucoes.svg" width="100%" alt="Agentes de IA, automação, aplicações web, backend e dados." />
 </p>
 
-**Agentes de IA** (LLMs, RAG, fluxos multi-agente) · **Automação** (n8n, webhooks, APIs) · **Web** (React, Next.js, TypeScript) · **Backend e dados** (Python, Node.js, Supabase, PostgreSQL)
+**Agentes de IA** (LLMs, RAG, fluxos multi-agente) · **Automação** ( webhooks, APIs) · **Web** (React, Next.js, TypeScript) · **Backend e dados** (Python, Node.js, Supabase, PostgreSQL)
 
 ## 🚀 Projetos
 
